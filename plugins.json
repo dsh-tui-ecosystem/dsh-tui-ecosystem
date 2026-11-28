@@ -1,6 +1,6 @@
 {
   "$schema": "plugins 收录列表 · 作者提 PR 或经在线提交审批后更新；网站构建/运行时直接读取本文件",
-  "updatedAt": "2026-11-19",
+  "updatedAt": "2026-11-28",
   "plugins": [
     {
       "name": "dsh-tui",
@@ -752,6 +752,23 @@
       "kind": "plugin",
       "featured": false,
       "addedAt": "2026-11-19"
+    },
+    {
+      "name": "dsh-tui-gh-panel",
+      "displayName": "GitHub Panel",
+      "description": "为 dsh-TUI 提供只读 GitHub 收件侧栏：PR / Issue / Discussions / 当前仓库四段收件箱（分配 a、发起 @、提及 m、等审 r 标签），open PR 带失败 check 名与冲突标记，默认分支 CI 摘要；变化标记与 URL 锚定选择、分段滚动、限流自动退避，数据全走 gh CLI，token 不经过插件。安装：dsh plugin --profile dsh-tui add dsh-tui-gh-panel",
+      "author": "SHYXIN",
+      "repo": "https://github.com/SHYXIN/dsh-tui-gh-panel",
+      "npm": "dsh-tui-gh-panel",
+      "tags": [
+        "TUI",
+        "GitHub",
+        "侧边栏",
+        "收件箱"
+      ],
+      "kind": "plugin",
+      "featured": false,
+      "addedAt": "2026-11-28"
     }
   ]
 }
