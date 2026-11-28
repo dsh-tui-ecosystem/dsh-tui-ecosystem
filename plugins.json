@@ -1,6 +1,6 @@
 {
   "$schema": "plugins 收录列表 · 作者提 PR 或经在线提交审批后更新；网站构建/运行时直接读取本文件",
-  "updatedAt": "2026-11-19",
+  "updatedAt": "2026-11-28",
   "plugins": [
     {
       "name": "dsh-tui",
@@ -752,6 +752,23 @@
       "kind": "plugin",
       "featured": false,
       "addedAt": "2026-11-19"
+    },
+    {
+      "name": "dsh-tui-cnb-panel",
+      "displayName": "CNB Panel",
+      "description": "CNB (cnb.cool) 的 MR / Issue / Build 四段收件侧栏：MR 按关系分桶、当前仓库流水线状态、仓库速览跳转；变化标记与 URL 锚定选择、分段滚动折叠、R 手刷无轮询。数据全走 cnb CLI（OpenAPI），token 不经过插件进程。安装：dsh plugin --profile dsh-tui add dsh-tui-cnb-panel",
+      "author": "SHYXIN",
+      "repo": "https://github.com/SHYXIN/dsh-tui-cnb-panel",
+      "npm": "dsh-tui-cnb-panel",
+      "tags": [
+        "TUI",
+        "CNB",
+        "侧边栏",
+        "收件箱"
+      ],
+      "kind": "plugin",
+      "featured": false,
+      "addedAt": "2026-11-28"
     }
   ]
 }
