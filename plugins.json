@@ -793,6 +793,18 @@
       "kind": "plugin",
       "featured": false,
       "addedAt": "2026-11-29"
+    },
+    {
+      "name": "dsh-tui-gitlab-panel",
+      "displayName": "dsh-tui-gitlab-panel",
+      "description": "为 dsh-TUI 提供 GitLab MR/Issue 侧栏面板，基于 glab CLI 免令牌泄露，适合在公司 GitLab 中快速查看和处理待办；安装：dsh plugin add dsh-tui-gitlab-panel。",
+      "author": "SHYXIN",
+      "repo": "https://github.com/SHYXIN/dsh-tui-gitlab-panel",
+      "npm": null,
+      "tags": [],
+      "kind": "plugin",
+      "featured": false,
+      "addedAt": "2026-11-29"
     }
   ]
 }
