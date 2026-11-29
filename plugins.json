@@ -781,6 +781,18 @@
       "kind": "plugin",
       "featured": false,
       "addedAt": "2026-11-29"
+    },
+    {
+      "name": "dsh-tui-cnb-panel",
+      "displayName": "dsh-tui-cnb-panel",
+      "description": "装上它，即可在 dsh-TUI 侧栏直接查看 CNB 的 MR、Issue 与 Build 状态，免去反复切换网页。安装方式：dsh plugin add dsh-tui-cnb-panel",
+      "author": "SHYXIN",
+      "repo": "https://github.com/SHYXIN/dsh-tui-cnb-panel",
+      "npm": null,
+      "tags": [],
+      "kind": "plugin",
+      "featured": false,
+      "addedAt": "2026-11-29"
     }
   ]
 }
