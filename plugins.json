@@ -1,6 +1,6 @@
 {
   "$schema": "plugins 收录列表 · 作者提 PR 或经在线提交审批后更新；网站构建/运行时直接读取本文件",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "plugins": [
     {
       "name": "dsh-tui",
@@ -769,6 +769,18 @@
       "kind": "plugin",
       "featured": false,
       "addedAt": "2026-11-28"
+    },
+    {
+      "name": "dsh-tui-gitee-panel",
+      "displayName": "dsh-tui-gitee-panel",
+      "description": "在 dsh-TUI 内直接查看 Gitee Issue 与 PR 的侧栏面板；配置 GITEE_TOKEN 后即可跟踪仓库动态。安装：dsh plugin add dsh-tui-gitee-panel",
+      "author": "SHYXIN",
+      "repo": "https://github.com/SHYXIN/dsh-tui-gitee-panel",
+      "npm": null,
+      "tags": [],
+      "kind": "plugin",
+      "featured": false,
+      "addedAt": "2026-11-29"
     }
   ]
 }
