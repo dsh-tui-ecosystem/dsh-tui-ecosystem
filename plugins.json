@@ -785,11 +785,16 @@
     {
       "name": "dsh-tui-cnb-panel",
       "displayName": "CNB Panel",
-      "description": "装上它，即可在 dsh-TUI 侧栏直接查看 CNB 的 MR、Issue 与 Build 状态，免去反复切换网页。数据走 cnb CLI（OpenAPI），CNB_TOKEN 用户级环境变量自动导入，token 不经过插件。安装：dsh plugin --profile dsh-tui add dsh-tui-cnb-panel",
+      "description": "CNB (cnb.cool) 的 MR / Issue / Build 四段收件侧栏：MR 按关系分桶、当前仓库流水线状态、仓库速览跳转；变化标记与 URL 锚定选择、分段滚动折叠、R 手刷无轮询。数据全走 cnb CLI（OpenAPI），token 不经过插件进程。安装：dsh plugin --profile dsh-tui add dsh-tui-cnb-panel",
       "author": "SHYXIN",
       "repo": "https://github.com/SHYXIN/dsh-tui-cnb-panel",
       "npm": "dsh-tui-cnb-panel",
-      "tags": [],
+      "tags": [
+        "TUI",
+        "CNB",
+        "侧边栏",
+        "收件箱"
+      ],
       "kind": "plugin",
       "featured": false,
       "addedAt": "2026-11-29"
