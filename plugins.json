@@ -1,6 +1,6 @@
 {
   "$schema": "plugins 收录列表 · 作者提 PR 或经在线提交审批后更新；网站构建/运行时直接读取本文件",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "plugins": [
     {
       "name": "dsh-tui",
@@ -772,11 +772,11 @@
     },
     {
       "name": "dsh-tui-gitee-panel",
-      "displayName": "dsh-tui-gitee-panel",
-      "description": "在 dsh-TUI 内直接查看 Gitee Issue 与 PR 的侧栏面板；配置 GITEE_TOKEN 后即可跟踪仓库动态。安装：dsh plugin add dsh-tui-gitee-panel",
+      "displayName": "Gitee Panel",
+      "description": "为 dsh-TUI 提供只读 Gitee 收件侧栏：Issue / PR / 仓库速览三段收件箱，1-3 折叠、f 子串过滤、新条目标记（• 与段头 +n）、URL 锚定选择、分段滚动窗口，R 手刷无轮询；数据走 Gitee API v5 + 用户级 GITEE_TOKEN，token 不经过插件。安装：dsh plugin --profile dsh-tui add @theshyxin/dsh-tui-gitee-panel",
       "author": "SHYXIN",
       "repo": "https://github.com/SHYXIN/dsh-tui-gitee-panel",
-      "npm": null,
+      "npm": "@theshyxin/dsh-tui-gitee-panel",
       "tags": [],
       "kind": "plugin",
       "featured": false,
@@ -784,11 +784,11 @@
     },
     {
       "name": "dsh-tui-cnb-panel",
-      "displayName": "dsh-tui-cnb-panel",
-      "description": "装上它，即可在 dsh-TUI 侧栏直接查看 CNB 的 MR、Issue 与 Build 状态，免去反复切换网页。安装方式：dsh plugin add dsh-tui-cnb-panel",
+      "displayName": "CNB Panel",
+      "description": "装上它，即可在 dsh-TUI 侧栏直接查看 CNB 的 MR、Issue 与 Build 状态，免去反复切换网页。数据走 cnb CLI（OpenAPI），CNB_TOKEN 用户级环境变量自动导入，token 不经过插件。安装：dsh plugin --profile dsh-tui add dsh-tui-cnb-panel",
       "author": "SHYXIN",
       "repo": "https://github.com/SHYXIN/dsh-tui-cnb-panel",
-      "npm": null,
+      "npm": "dsh-tui-cnb-panel",
       "tags": [],
       "kind": "plugin",
       "featured": false,
@@ -796,11 +796,11 @@
     },
     {
       "name": "dsh-tui-gitlab-panel",
-      "displayName": "dsh-tui-gitlab-panel",
-      "description": "为 dsh-TUI 提供 GitLab MR/Issue 侧栏面板，基于 glab CLI 免令牌泄露，适合在公司 GitLab 中快速查看和处理待办；安装：dsh plugin add dsh-tui-gitlab-panel。",
+      "displayName": "GitLab Panel",
+      "description": "为 dsh-TUI 提供只读 GitLab 收件侧栏：MR 收件箱（review requested / assigned / created 三桶去重合并）/ Issue / 仓库速览三段，pipeline 与合并状态行尾缀、折叠持久化、f 过滤、新条目标记、分段滚动窗口，R 手刷无轮询；数据走 glab CLI（显式 --hostname，token 不经过插件），兼容自建实例（实测 GitLab 15.2.5）。安装：dsh plugin --profile dsh-tui add @theshyxin/dsh-tui-gitlab-panel",
       "author": "SHYXIN",
       "repo": "https://github.com/SHYXIN/dsh-tui-gitlab-panel",
-      "npm": null,
+      "npm": "@theshyxin/dsh-tui-gitlab-panel",
       "tags": [],
       "kind": "plugin",
       "featured": false,
