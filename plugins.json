@@ -1,6 +1,6 @@
 {
   "$schema": "plugins 收录列表 · 作者提 PR 或经在线提交审批后更新；网站构建/运行时直接读取本文件",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-30",
   "plugins": [
     {
       "name": "dsh-tui",
@@ -754,6 +754,35 @@
       "addedAt": "2026-11-19"
     },
     {
+      "name": "dsh-tui-gh-panel",
+      "displayName": "GitHub Panel",
+      "description": "为 dsh-TUI 提供只读 GitHub 收件侧栏：PR / Issue / Discussions / 当前仓库四段收件箱（分配 a、发起 @、提及 m、等审 r 标签），open PR 带失败 check 名与冲突标记，默认分支 CI 摘要；变化标记与 URL 锚定选择、分段滚动、限流自动退避，数据全走 gh CLI，token 不经过插件。安装：dsh plugin --profile dsh-tui add dsh-tui-gh-panel",
+      "author": "SHYXIN",
+      "repo": "https://github.com/SHYXIN/dsh-tui-gh-panel",
+      "npm": "dsh-tui-gh-panel",
+      "tags": [
+        "TUI",
+        "GitHub",
+        "侧边栏",
+        "收件箱"
+      ],
+      "kind": "plugin",
+      "featured": false,
+      "addedAt": "2026-11-28"
+    },
+    {
+      "name": "dsh-tui-gitee-panel",
+      "displayName": "Gitee Panel",
+      "description": "为 dsh-TUI 提供只读 Gitee 收件侧栏：Issue / PR / 仓库速览三段收件箱，1-3 折叠、f 子串过滤、新条目标记（• 与段头 +n）、URL 锚定选择、分段滚动窗口，R 手刷无轮询；数据走 Gitee API v5 + 用户级 GITEE_TOKEN，token 不经过插件。安装：dsh plugin --profile dsh-tui add @theshyxin/dsh-tui-gitee-panel",
+      "author": "SHYXIN",
+      "repo": "https://github.com/SHYXIN/dsh-tui-gitee-panel",
+      "npm": "@theshyxin/dsh-tui-gitee-panel",
+      "tags": [],
+      "kind": "plugin",
+      "featured": false,
+      "addedAt": "2026-11-29"
+    },
+    {
       "name": "dsh-tui-cnb-panel",
       "displayName": "CNB Panel",
       "description": "CNB (cnb.cool) 的 MR / Issue / Build 四段收件侧栏：MR 按关系分桶、当前仓库流水线状态、仓库速览跳转；变化标记与 URL 锚定选择、分段滚动折叠、R 手刷无轮询。数据全走 cnb CLI（OpenAPI），token 不经过插件进程。安装：dsh plugin --profile dsh-tui add dsh-tui-cnb-panel",
@@ -768,7 +797,19 @@
       ],
       "kind": "plugin",
       "featured": false,
-      "addedAt": "2026-11-28"
+      "addedAt": "2026-11-29"
+    },
+    {
+      "name": "dsh-tui-gitlab-panel",
+      "displayName": "GitLab Panel",
+      "description": "为 dsh-TUI 提供只读 GitLab 收件侧栏：MR 收件箱（review requested / assigned / created 三桶去重合并）/ Issue / 仓库速览三段，pipeline 与合并状态行尾缀、折叠持久化、f 过滤、新条目标记、分段滚动窗口，R 手刷无轮询；数据走 glab CLI（显式 --hostname，token 不经过插件），兼容自建实例（实测 GitLab 15.2.5）。安装：dsh plugin --profile dsh-tui add @theshyxin/dsh-tui-gitlab-panel",
+      "author": "SHYXIN",
+      "repo": "https://github.com/SHYXIN/dsh-tui-gitlab-panel",
+      "npm": "@theshyxin/dsh-tui-gitlab-panel",
+      "tags": [],
+      "kind": "plugin",
+      "featured": false,
+      "addedAt": "2026-11-29"
     }
   ]
 }
