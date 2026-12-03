@@ -1,6 +1,6 @@
 {
   "$schema": "plugins 收录列表 · 作者提 PR 或经在线提交审批后更新；网站构建/运行时直接读取本文件",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-03",
   "plugins": [
     {
       "name": "dsh-tui",
@@ -810,6 +810,22 @@
       "kind": "plugin",
       "featured": false,
       "addedAt": "2026-11-29"
+    },
+    {
+      "name": "dsh-skill-porter",
+      "displayName": "dsh Skill Porter",
+      "description": "把任意 skill 打包成 DSH 插件：支持 Route A（静态注册）与 Route B（provider + resourceBase 懒加载），含 manifest/文档/注册一致性等验证门控与迁移工具，适用于 DSH Core 源码、其他生态 skill 或自建 skill。安装：dsh plugin --profile dsh-tui add github:Jensenwgd/dsh-skill-porter",
+      "author": "Jensenwgd",
+      "repo": "https://github.com/Jensenwgd/dsh-skill-porter",
+      "npm": null,
+      "tags": [
+        "skill",
+        "迁移",
+        "开发工具"
+      ],
+      "kind": "plugin",
+      "featured": false,
+      "addedAt": "2026-12-03"
     }
   ]
 }
