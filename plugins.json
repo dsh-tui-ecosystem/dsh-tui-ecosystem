@@ -1,6 +1,6 @@
 {
   "$schema": "plugins 收录列表 · 作者提 PR 或经在线提交审批后更新；网站构建/运行时直接读取本文件",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-03",
   "plugins": [
     {
       "name": "dsh-tui",
